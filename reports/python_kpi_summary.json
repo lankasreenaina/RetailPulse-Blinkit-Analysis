@@ -1,0 +1,429 @@
+{
+  "kpis": {
+    "total_sales": 1201681.4928000001,
+    "average_sales": 140.99278338613166,
+    "median_sales": 143.0128,
+    "catalog_listings": 8523,
+    "unique_skus": 1559,
+    "active_outlets": 10,
+    "average_rating": 3.965857092573038,
+    "median_rating": 4.0
+  },
+  "audit": {
+    "rows": 8523,
+    "unique_items": 1559,
+    "unique_outlets": 10,
+    "exact_dupes": 0,
+    "null_item_weight": 1463,
+    "zero_visibility_rows": 526,
+    "mixed_size_outlets": [
+      "OUT010",
+      "OUT017",
+      "OUT045"
+    ]
+  },
+  "fat_std": [
+    {
+      "item_fat_content_std": "Low Fat",
+      "total_sales": 776319.6884,
+      "average_sales": 140.71409976436468,
+      "catalog_listings": 5517,
+      "average_rating": 3.9662860250135945,
+      "avg_visibility_raw": 0.06433009190955229,
+      "sales_pct": 64.60278310445824
+    },
+    {
+      "item_fat_content_std": "Regular",
+      "total_sales": 425361.8044,
+      "average_sales": 141.50425961410514,
+      "catalog_listings": 3006,
+      "average_rating": 3.965069860279441,
+      "avg_visibility_raw": 0.06943921140485695,
+      "sales_pct": 35.39721689554176
+    }
+  ],
+  "fat_biz": [
+    {
+      "item_fat_content_biz": "Low Fat",
+      "total_sales": 549865.4326,
+      "average_sales": 140.34339780500252,
+      "catalog_listings": 3918,
+      "average_rating": 3.956636038795304,
+      "avg_visibility_raw": 0.06641469298136804,
+      "sales_pct": 45.75800125861769
+    },
+    {
+      "item_fat_content_biz": "Regular",
+      "total_sales": 425361.8044,
+      "average_sales": 141.50425961410514,
+      "catalog_listings": 3006,
+      "average_rating": 3.965069860279441,
+      "avg_visibility_raw": 0.06943921140485695,
+      "sales_pct": 35.39721689554176
+    },
+    {
+      "item_fat_content_biz": "Non-Edible",
+      "total_sales": 226454.2558,
+      "average_sales": 141.6224238899312,
+      "catalog_listings": 1599,
+      "average_rating": 3.9899312070043775,
+      "avg_visibility_raw": 0.05922223262288931,
+      "sales_pct": 18.84478184584054
+    }
+  ],
+  "item_type": [
+    {
+      "item_type": "Fruits and Vegetables",
+      "total_sales": 178124.081,
+      "average_sales": 144.5812345779221,
+      "catalog_listings": 1232,
+      "average_rating": 3.956168831168831,
+      "avg_visibility_raw": 0.06851298394480519,
+      "sales_pct": 14.822902912897387
+    },
+    {
+      "item_type": "Snack Foods",
+      "total_sales": 175433.9224,
+      "average_sales": 146.19493533333335,
+      "catalog_listings": 1200,
+      "average_rating": 3.9489166666666664,
+      "avg_visibility_raw": 0.06685022368416667,
+      "sales_pct": 14.59903672072264
+    },
+    {
+      "item_type": "Household",
+      "total_sales": 135976.5254,
+      "average_sales": 149.4247531868132,
+      "catalog_listings": 910,
+      "average_rating": 3.998681318681319,
+      "avg_visibility_raw": 0.0613223144,
+      "sales_pct": 11.315521310323703
+    },
+    {
+      "item_type": "Frozen Foods",
+      "total_sales": 118558.8814,
+      "average_sales": 138.50336612149533,
+      "catalog_listings": 856,
+      "average_rating": 3.9711448598130845,
+      "avg_visibility_raw": 0.06564523968574766,
+      "sales_pct": 9.866081995134143
+    },
+    {
+      "item_type": "Dairy",
+      "total_sales": 101276.4616,
+      "average_sales": 148.49921055718474,
+      "catalog_listings": 682,
+      "average_rating": 3.9658357771260992,
+      "avg_visibility_raw": 0.07242727163929619,
+      "sales_pct": 8.427895595197935
+    },
+    {
+      "item_type": "Canned",
+      "total_sales": 90706.729,
+      "average_sales": 139.76383513097073,
+      "catalog_listings": 649,
+      "average_rating": 3.994298921417566,
+      "avg_visibility_raw": 0.06812931539445301,
+      "sales_pct": 7.548317049357823
+    },
+    {
+      "item_type": "Baking Goods",
+      "total_sales": 81894.7364,
+      "average_sales": 126.38076604938271,
+      "catalog_listings": 648,
+      "average_rating": 3.9830246913580245,
+      "avg_visibility_raw": 0.06916929978858025,
+      "sales_pct": 6.8150118721708575
+    },
+    {
+      "item_type": "Health and Hygiene",
+      "total_sales": 68025.8388,
+      "average_sales": 130.81892076923077,
+      "catalog_listings": 520,
+      "average_rating": 3.9861538461538464,
+      "avg_visibility_raw": 0.05521597975384616,
+      "sales_pct": 5.660887615194533
+    },
+    {
+      "item_type": "Meat",
+      "total_sales": 59449.8638,
+      "average_sales": 139.88203247058823,
+      "catalog_listings": 425,
+      "average_rating": 4.023058823529412,
+      "avg_visibility_raw": 0.06228381120470588,
+      "sales_pct": 4.94722305005112
+    },
+    {
+      "item_type": "Soft Drinks",
+      "total_sales": 58514.167,
+      "average_sales": 131.49251011235955,
+      "catalog_listings": 445,
+      "average_rating": 3.9206741573033708,
+      "avg_visibility_raw": 0.0639722509730337,
+      "sales_pct": 4.869357425457056
+    },
+    {
+      "item_type": "Breads",
+      "total_sales": 35379.1198,
+      "average_sales": 140.95266852589643,
+      "catalog_listings": 251,
+      "average_rating": 3.8812749003984064,
+      "avg_visibility_raw": 0.06625509788047809,
+      "sales_pct": 2.9441345324844965
+    },
+    {
+      "item_type": "Hard Drinks",
+      "total_sales": 29334.6806,
+      "average_sales": 137.07794672897197,
+      "catalog_listings": 214,
+      "average_rating": 3.9074766355140187,
+      "avg_visibility_raw": 0.06494255579906541,
+      "sales_pct": 2.4411360893682557
+    },
+    {
+      "item_type": "Others",
+      "total_sales": 22451.8916,
+      "average_sales": 132.8514295857988,
+      "catalog_listings": 169,
+      "average_rating": 3.954437869822485,
+      "avg_visibility_raw": 0.060241031881656804,
+      "sales_pct": 1.868372920322302
+    },
+    {
+      "item_type": "Starchy Foods",
+      "total_sales": 21880.0274,
+      "average_sales": 147.83802297297296,
+      "catalog_listings": 148,
+      "average_rating": 3.9202702702702705,
+      "avg_visibility_raw": 0.06756356403378379,
+      "sales_pct": 1.8207842536559364
+    },
+    {
+      "item_type": "Breakfast",
+      "total_sales": 15596.6966,
+      "average_sales": 141.78815090909092,
+      "catalog_listings": 110,
+      "average_rating": 3.932727272727273,
+      "avg_visibility_raw": 0.08572300932727273,
+      "sales_pct": 1.2979060336244863
+    },
+    {
+      "item_type": "Seafood",
+      "total_sales": 9077.87,
+      "average_sales": 141.84171875,
+      "catalog_listings": 64,
+      "average_rating": 3.959375,
+      "avg_visibility_raw": 0.074976079734375,
+      "sales_pct": 0.7554306240373181
+    }
+  ],
+  "location_type": [
+    {
+      "outlet_location_type": "Tier 3",
+      "total_sales": 472133.0332,
+      "average_sales": 140.93523379104477,
+      "catalog_listings": 3350,
+      "average_rating": 3.961074626865672,
+      "avg_visibility_raw": 0.06675071968597014,
+      "sales_pct": 39.28936544573869
+    },
+    {
+      "outlet_location_type": "Tier 2",
+      "total_sales": 393150.6476,
+      "average_sales": 141.16719842010772,
+      "catalog_listings": 2785,
+      "average_rating": 3.962010771992819,
+      "avg_visibility_raw": 0.06103782798240574,
+      "sales_pct": 32.71670987325703
+    },
+    {
+      "outlet_location_type": "Tier 1",
+      "total_sales": 336397.812,
+      "average_sales": 140.87010552763817,
+      "catalog_listings": 2388,
+      "average_rating": 3.9770519262981576,
+      "avg_visibility_raw": 0.07120524483626466,
+      "sales_pct": 27.99392468100429
+    }
+  ],
+  "outlet_type": [
+    {
+      "outlet_type": "Supermarket Type1",
+      "total_sales": 787549.8928,
+      "average_sales": 141.21389506903353,
+      "catalog_listings": 5577,
+      "average_rating": 3.9632418863188095,
+      "avg_visibility_raw": 0.06072284275632061,
+      "sales_pct": 65.53732395137041
+    },
+    {
+      "outlet_type": "Grocery Store",
+      "total_sales": 151939.149,
+      "average_sales": 140.29468975069253,
+      "catalog_listings": 1083,
+      "average_rating": 3.985872576177285,
+      "avg_visibility_raw": 0.10486230210249307,
+      "sales_pct": 12.643878590987649
+    },
+    {
+      "outlet_type": "Supermarket Type2",
+      "total_sales": 131477.7764,
+      "average_sales": 141.67863836206897,
+      "catalog_listings": 928,
+      "average_rating": 3.971228448275862,
+      "avg_visibility_raw": 0.06101449889655173,
+      "sales_pct": 10.941150145671944
+    },
+    {
+      "outlet_type": "Supermarket Type3",
+      "total_sales": 130714.6746,
+      "average_sales": 139.80179101604278,
+      "catalog_listings": 935,
+      "average_rating": 3.9529411764705884,
+      "avg_visibility_raw": 0.05861472122245989,
+      "sales_pct": 10.877647311969984
+    }
+  ],
+  "outlet_size_raw": [
+    {
+      "outlet_size": "Medium",
+      "total_sales": 507895.7364,
+      "average_sales": 139.87764703938308,
+      "catalog_listings": 3631,
+      "average_rating": 3.9774166896171854,
+      "avg_visibility_raw": 0.0627802041905811,
+      "sales_pct": 42.26542053307056
+    },
+    {
+      "outlet_size": "Small",
+      "total_sales": 444794.1704,
+      "average_sales": 141.69932156737815,
+      "catalog_listings": 3139,
+      "average_rating": 3.9639375597323987,
+      "avg_visibility_raw": 0.06922747142497611,
+      "sales_pct": 37.01431478016685
+    },
+    {
+      "outlet_size": "High",
+      "total_sales": 248991.586,
+      "average_sales": 142.0374135767256,
+      "catalog_listings": 1753,
+      "average_rating": 3.945350827153451,
+      "avg_visibility_raw": 0.06753190663377068,
+      "sales_pct": 20.720264686762597
+    }
+  ],
+  "cohort_year": [
+    {
+      "outlet_establishment_year": 2011,
+      "outlets_opened": 1,
+      "cohort_total_sales": 78131.5666,
+      "catalog_listings": 555,
+      "avg_sales_per_listing": 140.77759747747749,
+      "average_rating": 3.9771171171171176,
+      "avg_sales_per_outlet": 78131.5666
+    },
+    {
+      "outlet_establishment_year": 2012,
+      "outlets_opened": 1,
+      "cohort_total_sales": 130476.8598,
+      "catalog_listings": 930,
+      "avg_sales_per_listing": 140.29769870967743,
+      "average_rating": 3.985483870967742,
+      "avg_sales_per_outlet": 130476.8598
+    },
+    {
+      "outlet_establishment_year": 2014,
+      "outlets_opened": 1,
+      "cohort_total_sales": 131809.0156,
+      "catalog_listings": 932,
+      "avg_sales_per_listing": 141.4259824034335,
+      "average_rating": 3.949570815450644,
+      "avg_sales_per_outlet": 131809.0156
+    },
+    {
+      "outlet_establishment_year": 2015,
+      "outlets_opened": 1,
+      "cohort_total_sales": 130942.7802,
+      "catalog_listings": 929,
+      "avg_sales_per_listing": 140.95024779332616,
+      "average_rating": 3.9599569429494084,
+      "avg_sales_per_outlet": 130942.7802
+    },
+    {
+      "outlet_establishment_year": 2016,
+      "outlets_opened": 1,
+      "cohort_total_sales": 132113.3698,
+      "catalog_listings": 930,
+      "avg_sales_per_listing": 142.05738688172042,
+      "average_rating": 3.9583870967741936,
+      "avg_sales_per_outlet": 132113.3698
+    },
+    {
+      "outlet_establishment_year": 2017,
+      "outlets_opened": 1,
+      "cohort_total_sales": 133103.907,
+      "catalog_listings": 930,
+      "avg_sales_per_listing": 143.1224806451613,
+      "average_rating": 3.9445161290322583,
+      "avg_sales_per_outlet": 133103.907
+    },
+    {
+      "outlet_establishment_year": 2018,
+      "outlets_opened": 2,
+      "cohort_total_sales": 204522.257,
+      "catalog_listings": 1463,
+      "avg_sales_per_listing": 139.79648462064253,
+      "average_rating": 3.968147641831852,
+      "avg_sales_per_outlet": 102261.1285
+    },
+    {
+      "outlet_establishment_year": 2020,
+      "outlets_opened": 1,
+      "cohort_total_sales": 129103.9604,
+      "catalog_listings": 926,
+      "avg_sales_per_listing": 139.42112354211662,
+      "average_rating": 3.9816414686825055,
+      "avg_sales_per_outlet": 129103.9604
+    },
+    {
+      "outlet_establishment_year": 2022,
+      "outlets_opened": 1,
+      "cohort_total_sales": 131477.7764,
+      "catalog_listings": 928,
+      "avg_sales_per_listing": 141.67863836206897,
+      "average_rating": 3.971228448275862,
+      "avg_sales_per_outlet": 131477.7764
+    }
+  ],
+  "correlations": [
+    {
+      "pair": "Sales vs Rating",
+      "pearson_r": 0.01132929457690614,
+      "pearson_p": 0.29565259267355465,
+      "spearman_rho": -0.0004465348558665968,
+      "spearman_p": 0.9671220273374568
+    },
+    {
+      "pair": "Sales vs Item Visibility (raw)",
+      "pearson_r": -0.0013149598375738203,
+      "pearson_p": 0.9033904815936603,
+      "spearman_rho": 0.005687621917094208,
+      "spearman_p": 0.5995769144526446
+    },
+    {
+      "pair": "Sales vs Item Visibility (clean, >0)",
+      "pearson_r": -0.005699876072231713,
+      "pearson_p": 0.6103028008148573,
+      "spearman_rho": 0.0007740616534863385,
+      "spearman_p": 0.9448221559950165
+    },
+    {
+      "pair": "Sales vs Item Weight (imputed)",
+      "pearson_r": 0.02597473501670147,
+      "pearson_p": 0.016508286370518648,
+      "spearman_rho": 0.029523106976790555,
+      "spearman_p": 0.006427607487529456
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+# Private study & interview preparation (excluded from public GitHub repo)
+learning/
+
+# Local-only audit artifacts (retained locally, excluded from public repo)
+docs/PROJECT_AUDIT.md
+reports/FINAL_INTEGRATION_AUDIT.md
+
+# Third-party sample datasets & derived CSVs (kept locally, excluded until redistribution permission confirmed)
+data/raw/*.csv
+data/raw/*.xlsx
+data/processed/*.csv
+
+# SQL Server Management Studio (SSMS) / Visual Studio local cache
+.vs/
+*.wsuo
+*.suo
+*.user
+*.vsidx
+*.sqlite
+
+# Python & Jupyter
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+*.egg-info/
+build/
+dist/
+
+# Environment & secrets
+.env
+.env.*
+*.secret
+
+# OS & Editor artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
+~$*
+
+# Temporary / scratch files
+*.tmp
+*.bak
+*.log
+
+# Power BI local cache / temp exports (keep intentional .pbix/.pbit tracked when ready)
+*.pbix.tmp
+*.abf

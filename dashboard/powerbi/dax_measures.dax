@@ -1,0 +1,78 @@
+// ============================================================================
+// RetailPulse DAX Measures Reference
+// Synchronized with the SQL Server-backed model in RetailPulse.pbix:
+//   Tables: dim_item, dim_outlet, fact_retail_listings, _Measures
+// ============================================================================
+
+// --- 1. Core Executive KPIs (Page 1) ---
+
+Total Sales =
+SUM ( fact_retail_listings[sales] )
+// Format: $#,##0.00  (Expected: $1,201,681.49 / $1.20M)
+
+Average Sales =
+AVERAGE ( fact_retail_listings[sales] )
+// Format: $#,##0.00  (Expected: $140.99)
+
+Catalog Listings =
+COUNTROWS ( fact_retail_listings )
+// Format: #,##0      (Expected: 8,523)
+
+Unique SKUs =
+DISTINCTCOUNT ( fact_retail_listings[item_identifier] )
+// Format: #,##0      (Expected: 1,559)
+
+Active Outlets =
+DISTINCTCOUNT ( fact_retail_listings[outlet_identifier] )
+// Format: #,##0      (Expected: 10)
+
+Average Rating =
+AVERAGE ( fact_retail_listings[rating] )
+// Format: 0.00       (Expected: 3.97; source column must remain Decimal)
+
+
+// --- 2. Data Quality & Audit Measures (Page 2) ---
+
+Zero Visibility Listings =
+CALCULATE (
+    COUNTROWS ( fact_retail_listings ),
+    fact_retail_listings[is_zero_visibility] = 1
+)
+// Format: #,##0      (Expected: 526)
+
+Original Missing Weight =
+CALCULATE (
+    COUNTROWS ( fact_retail_listings ),
+    ISBLANK ( fact_retail_listings[item_weight_raw] )
+)
+// Format: #,##0      (Expected: 1,463 — all in OUT019 and OUT027)
+
+Unresolved Weight Listings =
+CALCULATE (
+    COUNTROWS ( fact_retail_listings ),
+    ISBLANK ( fact_retail_listings[item_weight_imputed] )
+)
+// Format: #,##0      (Expected: 4 — SKUs exclusive to OUT019/OUT027)
+
+
+// --- 3. Supplementary Analytical Measures (Optional / Reference) ---
+
+Avg Sales per Outlet =
+DIVIDE ( [Total Sales], [Active Outlets], BLANK () )
+// Format: $#,##0.00  (Normalizes the 2018 2-store cohort: $102,261.13/store)
+
+Sales % of Total =
+DIVIDE (
+    [Total Sales],
+    CALCULATE ( [Total Sales], ALLSELECTED ( fact_retail_listings ) ),
+    0
+)
+// Format: 0.00%
+
+Avg Visibility (Raw) =
+AVERAGE ( fact_retail_listings[item_visibility_raw] )
+// Format: 0.0000
+
+Avg Visibility (Clean >0) =
+AVERAGE ( fact_retail_listings[item_visibility_clean] )
+// Format: 0.0000
