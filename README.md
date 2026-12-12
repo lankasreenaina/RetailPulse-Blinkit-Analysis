@@ -62,7 +62,8 @@ RetailPulse/
 │   ├── VALIDATION_REPORT.md                # SQL vs. Python reconciliation & verification status
 │   └── PRIVACY_AND_GITHUB_CHECKLIST.md     # Repository hygiene checklist
 ├── assets/
-│   └── charts/                             # 6 publication-ready EDA charts from Python
+│   ├── charts/                             # 6 publication-ready EDA charts from Python
+│   └── dashboard-previews/                 # Power BI Desktop dashboard page previews
 ├── docs/
 │   ├── ARCHITECTURE.md
 │   ├── BUSINESS_INSIGHTS.md
@@ -99,7 +100,13 @@ All transformations are non-destructive (full details in [`docs/CLEANING_METHODO
 - **Page 1 (`RetailPulse | Executive Sales Overview`):** 6 KPI cards (`Total Sales`, `Average Sales`, `Catalog Listings`, `Unique SKUs`, `Active Outlets`, `Average Rating` preserved as decimal `3.97`), 4 slicers (`item_type`, `outlet_type`, `outlet_location_type`, `item_fat_content_biz`), fat-content donut, location column chart, and item-type bar chart.
 - **Page 2 (`RetailPulse | Outlet Performance & Data Quality`):** 3 data-quality cards (`Zero Visibility Listings`, `Original Missing Weight`, `Unresolved Weight Listings`), `canonical_outlet_size` and `outlet_establishment_year` column charts, outlet summary table, and the `2018` cohort/anomaly note.
 
-*(Note: Export PNG screenshots of Page 1 and Page 2 from Power BI Desktop into `assets/` if you wish to display dashboard previews directly in this README.)*
+## Power BI Dashboard Preview
+
+### Executive Sales Overview
+![Executive Sales Overview](assets/dashboard-previews/executive-sales-overview.png)
+
+### Outlet Performance & Data Quality
+![Outlet Performance & Data Quality](assets/dashboard-previews/outlet-performance-data-quality.png)
 
 ---
 
@@ -142,4 +149,4 @@ All transformations are non-destructive (full details in [`docs/CLEANING_METHODO
 ## 10. Limitations & Future Improvements
 
 - **Limitations:** Cross-sectional snapshot with no transaction dates (no seasonality/YoY growth), no unit price/quantity or gross margin (no profit/basket analysis), and `OUT010`/`OUT017`/`OUT045` carry mixed `Outlet Size` tags in source data.
-- **Future Improvements:** Incorporate longitudinal order-level timestamps & gross margin %, automate `pytest` + `sqlcmd` CI validation, and embed exported Page 1 & Page 2 Power BI screenshots in this README.
+- **Future Improvements:** Incorporate longitudinal order-level timestamps & gross margin %, automate `pytest` + `sqlcmd` CI validation, and add interactive Power BI Service web embeds.
